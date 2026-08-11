@@ -1,0 +1,10 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="#0A2818"/>
+  <circle cx="256" cy="256" r="220" fill="#0F3D2E" stroke="#F2C230" stroke-width="24"/>
+  <circle cx="256" cy="256" r="195" stroke="#F5F0E1" stroke-width="8" stroke-dasharray="24 16"/>
+  <path d="M256 310 Q265 240 272 170" stroke="#F2C230" stroke-width="16" stroke-linecap="round"/>
+  <path d="M272 170 Q210 130 180 160 Q220 160 255 190" stroke="#F2C230" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M272 170 Q334 130 364 160 Q324 160 289 190" stroke="#F2C230" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M272 170 Q272 100 272 70" stroke="#F2C230" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <text x="256" y="380" font-family="'Oswald', 'Noto Sans Devanagari', Arial, sans-serif" font-weight="700" font-size="110" fill="#E8377A" text-anchor="middle">गोवा</text>
+</svg>
