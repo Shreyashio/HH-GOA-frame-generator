@@ -23,8 +23,6 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "canvas": "3.2.3",
-    "lightningcss-linux-x64-gnu": "^1.33.0",
-    "lightningcss-win32-x64-msvc": "^1.33.0",
     "postcss": "^8.4.0",
     "tailwindcss": "4.3.3",
     "tsx": "4.23.11",
