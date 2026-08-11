@@ -5,6 +5,11 @@ import { SITE_NAME, SITE_DESC } from "@/lib/constants";
 export const metadata: Metadata = {
   title: `${SITE_NAME} · Frame Generator`,
   description: `${SITE_DESC}. Upload a photo, get your HH Goa 2026 profile picture frame — no login, no servers.`,
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
   openGraph: {
     title: `${SITE_NAME} · Frame Generator`,
     description: `Frame your photo for ${SITE_NAME}. No login, no servers. #FrameInGoa`,
